@@ -58,7 +58,7 @@ When a law gives no date of its own, the default rule applies: {{RULE}} {{RULE_S
 
 ## What AI did and did not do
 
-The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
+The source readers and builders were developed under Lexifina's direction with AI coding assistants.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
